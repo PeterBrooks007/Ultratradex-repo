@@ -8,7 +8,7 @@ const adminGeneralEmailTemplate = (name, introMessage) => {
                 button: {
                     color: '#386904', // Optional action button color
                     text: 'Go to dashboard',
-                    link: 'https://ultratradex.io/admin',
+                    link: 'https://ultratradex.live/admin',
                 },
             },
           

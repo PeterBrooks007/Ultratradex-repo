@@ -19,7 +19,7 @@ const sendCustomizedEmail = async (subject, send_to, template, reply_to, customi
     theme: "default",
     product: {
       name: `ultratradex Platform`,
-      link: "https://ultratradex.io/",
+      link: "https://ultratradex.live/",
       // Optional product logo
       logo: customizedLogo,
        // Custom logo height

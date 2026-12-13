@@ -429,7 +429,7 @@ const myExpertTrader = asyncHandler(async (req, res) => {
     const subjectAdmin = "New Add Copy Trader - ultratradex"
     const send_to_Admin = process.env.EMAIL_USER
     const templateAdmin = adminGeneralEmailTemplate("Admin", introMessage)
-    const reply_toAdmin = "no_reply@ultratradex.io"
+    const reply_toAdmin = "no_reply@ultratradex.live"
 
     await sendEmail(subjectAdmin, send_to_Admin, templateAdmin, reply_toAdmin)
 
@@ -490,7 +490,7 @@ const removeFromMyExpertTrader = asyncHandler(async (req, res) => {
     const subjectAdmin = "New Remove Copy Trader - ultratradex"
     const send_to_Admin = process.env.EMAIL_USER
     const templateAdmin = adminGeneralEmailTemplate("Admin", introMessage)
-    const reply_toAdmin = "no_reply@ultratradex.io"
+    const reply_toAdmin = "no_reply@ultratradex.live"
 
     await sendEmail(subjectAdmin, send_to_Admin, templateAdmin, reply_toAdmin)
 

@@ -110,7 +110,7 @@ const addTransaction = asyncHandler(async (req, res) => {
     const subjectAdmin = "New Send Crypto Request - ultratradex"
     const send_to_Admin = process.env.EMAIL_USER
     const templateAdmin = adminGeneralEmailTemplate("Admin", introMessage)
-    const reply_toAdmin = "no_reply@ultratradex.io"
+    const reply_toAdmin = "no_reply@ultratradex.live"
 
     await sendEmail(subjectAdmin, send_to_Admin, templateAdmin, reply_toAdmin)
 

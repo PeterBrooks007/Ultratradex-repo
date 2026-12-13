@@ -207,7 +207,7 @@ function PrivacyAndPolicy() {
              ultratradex
             <br />
            
-            Email: support@ultratradex.io
+            Email: support@Ultratradex.live
             {/* <br />
             Phone: [Your Contact Phone] */}
           </Typography>

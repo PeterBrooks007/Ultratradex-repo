@@ -36,7 +36,7 @@ const server = http.createServer(app);
 
 const io = new Server(server, {
   cors: {
-    origin: ["http://localhost:5173", "https://ultratradex.io"],
+    origin: ["http://localhost:5173", "https://ultratradex.live", "https://www.ultratradex.live"],
     methods: ["GET", "POST"],
   },
 });
@@ -48,7 +48,8 @@ app.use(
   cors({
     origin: [
       "http://localhost:3000",
-      "https://ultratradex.io",
+      "https://ultratradex.live",
+      "https://www.ultratradex.live",
       "http://localhost:5173",
     ],
     credentials: true,

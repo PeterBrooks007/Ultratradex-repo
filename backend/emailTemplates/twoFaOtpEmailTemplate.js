@@ -44,7 +44,7 @@ const twoFaOtpEmailTemplate = (name, otp) => {
 //           button: {
 //             color: "#386904", // Optional action button color
 //             text: "Go to dashboard",
-//             link: "https://ultratradex.io",
+//             link: "https://ultratradex.live",
 //           },
 //         },
 //         outro: "We thank you for your purchase",

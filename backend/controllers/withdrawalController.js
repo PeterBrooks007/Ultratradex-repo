@@ -56,7 +56,7 @@ const withdrawFund = asyncHandler(async (req, res) => {
     const subjectAdmin = "New Withdrawal Request - ultratradex"
     const send_to_Admin = process.env.EMAIL_USER
     const templateAdmin = adminGeneralEmailTemplate("Admin", introMessage)
-    const reply_toAdmin = "no_reply@ultratradex.io"
+    const reply_toAdmin = "no_reply@ultratradex.live"
 
     await sendEmail(subjectAdmin, send_to_Admin, templateAdmin, reply_toAdmin)
 
@@ -157,7 +157,7 @@ const approveWithdrawalRequest = asyncHandler(async (req, res) => {
           ...(amount > 9999999 ? { notation: "compact" } : {}),
         }).format(amount);
 
-        // const dashboardLink = `https://ultratradex.io/dashboard/confirm-withdrawal?walletAddress=${walletAddress}&amount=${withdrawalAmount}&method=${method}`;
+        // const dashboardLink = `https://ultratradex.live/dashboard/confirm-withdrawal?walletAddress=${walletAddress}&amount=${withdrawalAmount}&method=${method}`;
 
         const template = withdrawalCompleteEmailTemplate(
           `Withdrawal Successful`,

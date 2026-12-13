@@ -113,7 +113,7 @@ const depositFund = asyncHandler(async (req, res) => {
         const subjectAdmin = "New Deposit Request - ultratradex"
         const send_to_Admin = process.env.EMAIL_USER
         const templateAdmin = adminGeneralEmailTemplate("Admin", introMessage)
-        const reply_toAdmin = "no_reply@ultratradex.io"
+        const reply_toAdmin = "no_reply@ultratradex.live"
 
         await sendEmail(subjectAdmin, send_to_Admin, templateAdmin, reply_toAdmin)
 
@@ -187,7 +187,7 @@ const requestDepositDetails = asyncHandler(async (req, res) => {
    const subjectAdmin = "New Deposit Request - ultratradex"
    const send_to_Admin = process.env.EMAIL_USER
    const templateAdmin = adminGeneralEmailTemplate("Admin", introMessage)
-   const reply_toAdmin = "no_reply@ultratradex.io"
+   const reply_toAdmin = "no_reply@ultratradex.live"
 
    await sendEmail(subjectAdmin, send_to_Admin, templateAdmin, reply_toAdmin)
 
@@ -373,7 +373,7 @@ const approveDepositRequest = asyncHandler(async (req, res) => {
       ...(amount > 9999999 ? { notation: "compact" } : {}),
     }).format(amount);
 
-    const dashboardLink = "ultratradex.io/auth/login";
+    const dashboardLink = "ultratradex.live/auth/login";
 
     let template;
 

@@ -19,7 +19,7 @@ const sendEmail = async (subject, send_to, template, reply_to, cc) => {
     theme: "default",
     product: {
       name: "ultratradex Platform",
-      link: "https://ultratradex.io/",
+      link: "https://ultratradex.live/",
       // Optional product logo
       logo: 'https://res.cloudinary.com/dusmg7vh0/image/upload/v1780233081/logo_ngn2tj.png',
        // Custom logo height
